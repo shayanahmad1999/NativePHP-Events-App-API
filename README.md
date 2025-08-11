@@ -46,6 +46,52 @@ Inside you will find all the functions that you would expect:
 
 ---
 
+# Setup This Project
+
+This README will guide you through setting up and running the Laravel project locally.
+
+## Prerequisites
+
+Ensure the following tools are installed on your system:
+🔧 Tech Stack:
+
+-   PHP >= 8.4
+-   Laravel = 12
+-   Composer
+-   NPM
+-   MySQL or any supported database
+
+## Installation & Setup
+
+Follow the steps below to get started:
+
+```bash
+# Clone the repository
+git clone https://github.com/shayanahmad1999/laravel-vue-full-stack-laravel-api.git
+cd folder_name
+
+# Install PHP dependencies
+composer install
+
+# Install NPM dependencies
+npm install
+
+# Copy and set up the environment configuration
+cp .env.example .env
+
+# Generate application key
+php artisan key:generate
+
+
+# Run database migrations
+php artisan migrate
+
+# Run the development server
+php artisan serve
+npm run dev
+
+```
+
 ## How to use it?
 
 To use this kit, you can install it using:

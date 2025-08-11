@@ -46,7 +46,7 @@ Inside you will find all the functions that you would expect:
 
 ---
 
-# Setup This Project
+# Setup this Project
 
 This README will guide you through setting up and running the Laravel project locally.
 
@@ -67,8 +67,8 @@ Follow the steps below to get started:
 
 ```bash
 # Clone the repository
-git clone https://github.com/shayanahmad1999/laravel-vue-full-stack-laravel-api.git
-cd folder_name
+git clone https://github.com/shayanahmad1999/NativePHP-Events-App-API.git
+cd NativePHP-Events-App-API
 
 # Install PHP dependencies
 composer install
@@ -91,8 +91,8 @@ php artisan serve
 npm run dev
 
 ```
-
-## How to use it?
+# if you want to start from scratch?
+## Then use it!
 
 To use this kit, you can install it using:
 
